@@ -1,0 +1,26 @@
+body {
+background-color: powderblue}
+{
+    font-family: Arial;
+}
+
+h1 {
+    text-align: center;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: blue;
+    font-family: Arial;
+    margin: 5px;
+}
+
+div {
+    margin: 15px;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+span {
+    display: block;
+    font-size: 12px;
+}
